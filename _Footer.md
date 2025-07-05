@@ -2,7 +2,7 @@ Erackli (sonλ.) Ericsson (smell of errection in georgChina (georgian on china d
 
 https://drmowinckels.io/blog/2024/teaching-unlocks/
 
-[Question to Princess ÅSLAU.K.](https://github.com/drmowinckels/drmowinckels.github.io/discussions/113#discussioncomment-13668029) (by RÄgnaR Lი.)
+[Question to Princess ÅSLÅu.K.](https://github.com/drmowinckels/drmowinckels.github.io/discussions/113#discussioncomment-13668029) (by RÄgnaR Lი.)
 
 could be so, that our minds arrive from our parents genetic sequensing , there number & quality of genetic partners play role  in our lifes? 
 at end of genetic contact partners nerv ends send to each other mass off info, so at positive pregnancy embrio have to recive all mothers, fathers and those other contacts info too? 
